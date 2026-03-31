@@ -1,0 +1,14 @@
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/bin/Debug/net9.0/ADT_Grafi_NodiMatrice
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/bin/Debug/net9.0/ADT_Grafi_NodiMatrice.deps.json
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/bin/Debug/net9.0/ADT_Grafi_NodiMatrice.runtimeconfig.json
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/bin/Debug/net9.0/ADT_Grafi_NodiMatrice.dll
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/bin/Debug/net9.0/ADT_Grafi_NodiMatrice.pdb
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.AssemblyInfoInputs.cache
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.AssemblyInfo.cs
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.csproj.CoreCompileInputs.cache
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.dll
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/refint/ADT_Grafi_NodiMatrice.dll
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.pdb
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ADT_Grafi_NodiMatrice.genruntimeconfig.cache
+/Users/sor-team/Documents/source/ADT_Grafi_NodiMatrice/ADT_Grafi_NodiMatrice/obj/Debug/net9.0/ref/ADT_Grafi_NodiMatrice.dll
